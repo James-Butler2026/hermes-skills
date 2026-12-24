@@ -54,7 +54,6 @@ Skills stehen in der jeweiligen `SKILL.md`.
 Fehler gefunden? Schreib ein [Issue](https://github.com/James-Butler2026/hermes-skills/issues), aber bitte ohne
 echte Sendungsnummern oder Beträge.
 
-## Herkunft und Lizenz
+## Lizenz
 
-Mehrere Skills stammen aus meinem älteren Repo [openclaw-skills](https://github.com/James-Butler2026/openclaw-skills)
-und sind für Hermes überarbeitet. Hier geht es weiter. Lizenz: [MIT](LICENSE).
+[MIT](LICENSE). Mehrere Skills liefen vorher unter OpenClaw und sind für Hermes überarbeitet.
