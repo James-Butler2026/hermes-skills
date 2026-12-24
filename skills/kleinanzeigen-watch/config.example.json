@@ -1,0 +1,18 @@
+{
+  "suchen": [
+    {
+      "name": "Rennrad bis 300 Euro",
+      "keywords": "rennrad 56",
+      "max_preis": 300,
+      "titel_muss": null,
+      "titel_nicht": "(?i)(suche|defekt|bastler)"
+    },
+    {
+      "name": "Raspberry Pi 5",
+      "keywords": "raspberry pi 5",
+      "max_preis": null,
+      "titel_muss": "(?i)pi\\s*5",
+      "titel_nicht": "(?i)(gehäuse|netzteil|defekt)"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Hermes Skills: Beispielunterhaltung mit dem Ausgaben-Tracker und dem Kalender">
+  <rect width="1200" height="400" rx="24" fill="#16302b"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="64" y="172" font-size="64" font-weight="700" fill="#f6f1e4">Hermes Skills</text>
+    <text x="64" y="224" font-size="26" fill="#b9d3c6">Sechs deutschsprachige Skills</text>
+    <text x="64" y="260" font-size="26" fill="#b9d3c6">für den Hermes Agent</text>
+    <g font-size="23">
+      <rect x="800" y="44" width="336" height="58" rx="18" fill="#f2b84b"/>
+      <text x="824" y="81" fill="#2a1e05">12,50 € bei Rewe</text>
+      <rect x="600" y="118" width="470" height="58" rx="18" fill="#24463f"/>
+      <text x="624" y="155" fill="#f6f1e4">Gespeichert: 12,50 €, Lebensmittel</text>
+      <rect x="716" y="216" width="420" height="58" rx="18" fill="#f2b84b"/>
+      <text x="740" y="253" fill="#2a1e05">Zahnarzt am 15.3. um 14:30</text>
+      <rect x="600" y="290" width="470" height="58" rx="18" fill="#24463f"/>
+      <text x="624" y="327" fill="#f6f1e4">Eingetragen: Mo 15.03.2027, 14:30</text>
+    </g>
+  </g>
+</svg>

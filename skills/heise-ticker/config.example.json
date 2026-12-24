@@ -1,0 +1,35 @@
+{
+  "zeitzone": "Europe/Berlin",
+  "stunde": 12,
+  "max_artikel": 15,
+  "linux_kernel": true,
+  "stack": {
+    "debian": "Debian",
+    "docker": "Docker",
+    "kubernetes": "Kubernetes",
+    "nginx": "nginx",
+    "openssh": "OpenSSH",
+    "openssl": "OpenSSL",
+    "postgresql": "PostgreSQL",
+    "gitlab": "GitLab",
+    "grafana": "Grafana",
+    "python": "Python"
+  },
+  "eil_stack": {
+    "docker": "Docker",
+    "nginx": "nginx",
+    "openssh": "OpenSSH",
+    "openssl": "OpenSSL",
+    "gitlab": "GitLab",
+    "grafana": "Grafana"
+  },
+  "themen": {
+    "Netzwerk": ["netzwerk", "router", "switch", "vlan", "dns", "dhcp", "ipv6", "firewall", "vpn", "wlan", "glasfaser", "5g"],
+    "Windows/AD": ["windows", "active directory", "powershell", "entra", "exchange", "bitlocker"],
+    "Virtualisierung": ["virtualisierung", "hypervisor", "vmware", "kvm", "container", "docker", "kubernetes", "esxi"],
+    "Datenbanken": ["sql", "datenbank", "postgres", "mysql", "mariadb", "mongodb"],
+    "Datenschutz/Recht": ["dsgvo", "datenschutz", "bußgeld", "urteil", "gesetz", "eu-kommission", "klage"],
+    "Cloud": ["cloud", "aws", "azure", "saas", "serverless"],
+    "Programmierung": ["python", "javascript", "java", "rust", "golang", "c++", "framework", "programmiersprache"]
+  }
+}

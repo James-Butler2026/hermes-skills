@@ -1,0 +1,12 @@
+{
+  "Lebensmittel": ["rewe", "lidl", "aldi", "edeka", "kaufland", "penny", "netto", "dm", "rossmann", "biomarkt", "bäckerei", "bäcker", "norma", "supermarkt", "gemüse", "marktkauf", "nahkauf", "tegut", "globus"],
+  "Tanken": ["tankstelle", "aral", "shell", "avia", "agip", "bp", "esso", "jet", "omv", "getankt", "tanken", "benzin", "diesel", "sprit"],
+  "Essen auswärts": ["essen", "auswärts", "restaurant", "mcdonalds", "mc donalds", "burger king", "kfc", "subway", "pizzeria", "pizza", "imbiss", "döner", "sushi", "chinesisch", "italienisch", "kantine", "lieferdienst", "lieferando", "burger", "cafe", "café"],
+  "Shopping": ["amazon", "zalando", "media markt", "saturn", "ebay", "otto", "ikea", "action", "tedi"],
+  "Schule": ["schule", "bücher", "buch", "unterricht", "kurs", "lernen", "prüfung", "heft", "stift", "kopie"],
+  "Gesundheit": ["apotheke", "arzt", "medikament", "sport", "fitness", "physio", "zahnarzt"],
+  "Freizeit": ["kino", "netflix", "spotify", "steam", "konzert"],
+  "Transport": ["bahn", "bus", "öpnv", "ticket", "fahrkarte", "parken", "parkhaus"],
+  "Geldanlage": ["aktien", "binance", "bitcoin", "btc", "börse", "coinbase", "crypto", "depot", "etf", "eth", "ethereum", "fond", "fonds", "invest", "krypto", "ripple", "solana", "sparplan", "xrp"],
+  "Sonstiges": []
+}

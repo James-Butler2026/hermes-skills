@@ -1,0 +1,17 @@
+{
+  "_hinweis": "Stichworte je Warengruppe, der erste Treffer gewinnt. Stichworte bis 4 Zeichen zählen nur als ganzes Wort. _marken wird vor allen anderen geprüft.",
+  "_marken": {"haribo": "Süßes & Snacks", "apfelwein": "Getränke", "pepsi": "Getränke", "krapfen": "Backwaren", "pistazien": "Süßes & Snacks", "entkalker": "Haushalt & Drogerie", "papp-teller": "Haushalt & Drogerie", "pappteller": "Haushalt & Drogerie", "duftkerze": "Haushalt & Drogerie", "protein-mix": "Süßes & Snacks", "winegums": "Süßes & Snacks", "weingummi": "Süßes & Snacks", "katjes": "Süßes & Snacks", "trolli": "Süßes & Snacks"},
+  "Pfand": ["pfand", "leergut", "leerg", "leerg."],
+  "Fleisch & Wurst": ["fleisch", "wurst", "schinken", "salami", "hack", "haehn", "hähn", "huhn", "pute", "rind", "schwein", "schnitzel", "bratwurst", "wiener", "leberk", "aufschnitt", "speck", "gyros", "gulasch", "steak", "filet", "kabanos", "chorizo", "beinscheibe", "wade", "suppenfleisch", "metzger", "geflügel", "gefluegel", "frika", "brust"],
+  "Fisch": ["schlemmerfilet", "fisch", "lachs", "thunfisch", "forelle", "hering", "garnele", "matjes", "calamares"],
+  "Gemüse & Obst": ["gemüse", "gemuese", "obst", "tomate", "gurke", "salat", "paprika", "zwiebel", "karotte", "möhre", "moehre", "kartoffel", "banane", "apfel", "äpfel", "aepfel", "zitrone", "orange", "beere", "erdbeer", "traube", "birne", "avocado", "brokkoli", "zucchini", "spinat", "pilz", "champignon", "lauch", "kohl", "sellerie", "ingwer", "petersilie", "bundmöhren", "sauerkr", "clementin", "mandarine"],
+  "Milchprodukte & Eier": ["milch", "käse", "kaese", "joghurt", "quark", "sahne", "butter", "ei", "eier", "schmand", "frischkäse", "frischkaese", "mozzarella", "skyr", "kefir", "pudding", "vollmilch", "laktosefrei", "frischmilch", "h-milch"],
+  "Backwaren": ["brot", "brötchen", "broetchen", "semmel", "baguette", "croissant", "kuchen", "toast", "brezel", "spritzring", "brezen", "brezn", "bröt", "broet", "röhr"],
+  "Tiefkühl": ["frosta", "tiefkühl", "tiefkuehl", "tk ", "pizza", "pommes", "eis ", "eiscreme", "gefror", "nuggets", "tenders", "chicken tenders", "frühlingsrollen"],
+  "Getränke": ["wasser", "saft", "cola", "limo", "bier", "wein", "sekt", "kaffee", "tee", "energy", "sprudel", "hell", "pils", "radler", "schorle", "milchdrink", "coca", "fanta", "sprite", "red bull", "coffee", "whisk", "sirup", "espresso"],
+  "Süßes & Snacks": ["haribo", "schoko", "keks", "chips", "gummi", "bonbon", "praline", "nuss", "nuesse", "nüsse", "erdnuss", "popcorn", "riegel", "protein", "müsliriegel", "muesliriegel", "salzstangen", "flips", "traubenzucker", "eis am stiel", "snacks", "whey", "low carb", "lowcarb", "süßigkeit", "suessigkeit", "süßwaren", "sesam snaps", "sesam"],
+  "Vorrat & Gewürze": ["mehl", "zucker", "salz", "reis", "nudel", "pasta", "spaghetti", "sauce", "soße", "sosse", "öl", "oel", "essig", "dose", "konserve", "suppe", "gewürz", "gewuerz", "senf", "ketchup", "mayo", "müsli", "muesli", "haferflocken", "honig", "marmelade", "langkornreis", "kornreis", "erythrit", "stevia", "dinkelmehl", "kokosöl", "kokosoel"],
+  "Haushalt & Drogerie": ["spül", "spuel", "wasch", "reiniger", "tabs", "müll", "muell", "beutel", "folie", "papier", "taschentuch", "zahnpasta", "dusch", "shampoo", "seife", "deo", "windel", "kerze", "batterie", "glühbirne", "katzenstreu", "tierfutter", "usb-c", "usb c", "kunststoff", "bratpfanne", "rasierschaum", "frostschutz", "fr0stschutz"],
+  "Lebensmittel": [],
+  "Sonstiges": []
+}
